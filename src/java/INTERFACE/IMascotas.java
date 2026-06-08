@@ -13,6 +13,7 @@ import java.util.List;
  */
 public interface IMascotas {
     
+    // VARIABLES LLAMADAS
     public boolean insertar(Mascota m);
     public List<Mascota> listarTodo();
     public Mascota buscarPorId(int id);

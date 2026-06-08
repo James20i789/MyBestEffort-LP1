@@ -104,6 +104,7 @@ public class MascotaDaoIMPL implements IMascotas {
         return lista;
     }
 
+    // BUSCADOR POR ID - MASCOTA
     @Override
     public Mascota buscarPorId(int id) {
         Mascota m = null;

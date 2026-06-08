@@ -57,7 +57,7 @@ public class TestMascota {
         }
     }
 
-    // BUSCAR MASCOTA POR ID
+    // BUSCADOR POR ID - CASE PETS
     public void buscarPorId() {
         Mascota m = dao.buscarPorId(1);
         System.out.println("\n--- BUSCAR POR ID ---");

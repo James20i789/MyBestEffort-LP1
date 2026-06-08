@@ -28,6 +28,7 @@ public class MascotaController extends HttpServlet {
     private final IMascotas mDAO = new MascotaDaoIMPL();
     private final Gson gson = new Gson();
 
+    // PROCESS REQUEST DIRECT FOR CONECTION WITH OUR API PLATAFORM - POSTMAN
     protected void processRequest(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
         response.setContentType("text/html;charset=UTF-8");
@@ -97,7 +98,7 @@ public class MascotaController extends HttpServlet {
         Mascota m = mDAO.buscarPorId(id); // ENVÍO DE DATOS A POSTMAN
         response.getWriter().print(gson.toJson(m)); // RECEPCIÓN DE DATOS A POSTMAN
     }
-    
+    // DESCRIPCIÓN BREVE DEL RECOJO DE DATOS
     @Override
     public String getServletInfo() {
         return "Short description";
