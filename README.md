@@ -7,7 +7,7 @@
     </td>
     <td valign="middle">
       <strong><code> JamesRios</code></strong><br>
-      Programador en desarrollo y autor de este repositorio <strong> | MyBestEffort EN ARQUITECTURA MVC - LP1 </strong>.
+      Programador en desarrollo y autor de este repositorio <strong> | CON ARQUITECTURA MVC - LP1 </strong>.
       <br><br>
       <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
     </td>
